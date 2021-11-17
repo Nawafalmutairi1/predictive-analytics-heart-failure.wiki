@@ -5,10 +5,10 @@ Causing heart failure and how to get prevention from it.**
 
 
 
-## The main risk associated with heart disease is high cholesterol.
 
 ![](https://github.com/Nawafalmutairi1/predictive-analytics-heart-failure/blob/main/All.png)
 
+## The main risk associated with heart disease is high cholesterol.
 
 
 ![](https://github.com/Nawafalmutairi1/predictive-analytics-heart-failure/blob/main/Cholesterol_type.png)
